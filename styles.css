@@ -1,0 +1,108 @@
+body{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.allsame {
+  width: 600px;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-bottom: 1px solid white;
+  outline: none;
+  font-size: 16px;
+  font-weight: lighter;
+   vertical-align: middle;
+  margin: 10px;
+}
+
+.allsame::placeholder {
+  color: white;
+}
+
+.allsame:focus {
+  border-bottom: 2px solid #00bcd4;
+}
+
+input[type="checkbox"] {
+  appearance: none;        /* remove default style */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 18px;
+  height: 18px;
+  border: 1px solid white;
+  background-color: black;
+  cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+  background-color: white;   /* fill white when checked */
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: black;
+  font-size: 14px;
+  position: absolute;
+}
+
+
+button{
+    margin: 20px;
+    padding: 10px;
+    width: 120px;
+}
+
+.checkbox-container {
+  display: flex;
+    margin: 10px;
+  align-items: center; /* vertically center checkbox + label */
+  gap: 6px;            /* space between checkbox and label */
+}
+
+/* Remove default style */
+input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 18px;
+  height: 18px;
+  border: 2px solid white;
+  border-radius: 50%;   /* makes it round */
+  background-color: black;
+  cursor: pointer;
+  position: relative;
+  vertical-align: middle;
+  margin-right: 6px; /* spacing before label */
+}
+
+/* When selected */
+input[type="radio"]:checked {
+  background-color: white;
+}
+
+/* Inner circle for checked radio */
+input[type="radio"]:checked::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+}
+
+.radio-container {
+    margin: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;  /* space between items */
+}
